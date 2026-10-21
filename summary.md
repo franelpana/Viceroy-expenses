@@ -36,19 +36,20 @@ Full transaction history: [`expenses.csv`](./expenses.csv).
 |---|---|
 | Domuso (rent) | $2,727.99 |
 | Xfinity | $276.26 |
+| Xfinity credits (2 × $100.00, 2026-10-13) | −$200.00 |
 | Xcel Energy | $137.83 |
-| **Total** | **$3,142.08** |
+| **Total** | **$2,942.08** |
 
-**Each person's share (50/50): $1,571.04**
+**Each person's share (50/50): $1,471.04**
 
-> Notes: The Xfinity bill ($276.26, auto-pay 2026-10-26) is far above prior months ($41.38) — worth
-> verifying; a separate $100.00 account credit was also noticed on 2026-10-13 and is not netted here.
+> Notes: The Xfinity bill ($276.26, auto-pay 2026-10-26) is far above prior months ($41.38); it is
+> offset by two separate $100.00 account credits Xfinity applied on 2026-10-13, netting to $76.26.
 > A separate Xcel Energy "Final Bill" of $8.77 (usage ending 2026-10-02) is excluded.
 
 ## Running total (August + September + October 2026)
 
-- **Combined total:** $6,035.92
-- **Each person's share (50/50):** $3,017.96
+- **Combined total:** $5,835.92
+- **Each person's share (50/50):** $2,917.96
 
 ## How this updates
 
