@@ -19,7 +19,7 @@ Full transaction history: [`expenses.csv`](./expenses.csv).
 > has already been paid and split between Francisco and Libby outside of this ledger, so it's
 > excluded from the totals above and not tracked further here.
 
-## Latest cycle: September 2026
+## September 2026
 
 | Vendor | Amount |
 |---|---|
@@ -30,10 +30,25 @@ Full transaction history: [`expenses.csv`](./expenses.csv).
 
 **Each person's share (50/50): $1,360.10**
 
-## Running total (August + September 2026)
+## Latest cycle: October 2026
 
-- **Combined total:** $2,893.84
-- **Each person's share (50/50):** $1,446.92
+| Vendor | Amount |
+|---|---|
+| Domuso (rent) | $2,727.99 |
+| Xfinity | $276.26 |
+| Xcel Energy | $137.83 |
+| **Total** | **$3,142.08** |
+
+**Each person's share (50/50): $1,571.04**
+
+> Notes: The Xfinity bill ($276.26, auto-pay 2026-10-26) is far above prior months ($41.38) — worth
+> verifying; a separate $100.00 account credit was also noticed on 2026-10-13 and is not netted here.
+> A separate Xcel Energy "Final Bill" of $8.77 (usage ending 2026-10-02) is excluded.
+
+## Running total (August + September + October 2026)
+
+- **Combined total:** $6,035.92
+- **Each person's share (50/50):** $3,017.96
 
 ## How this updates
 
