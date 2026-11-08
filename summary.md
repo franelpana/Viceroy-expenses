@@ -30,7 +30,20 @@ Full transaction history: [`expenses.csv`](./expenses.csv).
 
 **Each person's share (50/50): $1,360.10**
 
-## Latest cycle: October 2026
+## Latest cycle: November 2026
+
+| Vendor | Amount |
+|---|---|
+| Domuso (rent) | $2,715.47 |
+| Xfinity | $41.38 |
+| Xcel Energy | Not found this cycle (latest statement, $137.83 dated 2026-10-15, is already counted in October) |
+| **Total** | **$2,756.85** |
+
+**Each person's share (50/50): $1,378.43** (exact half is $1,378.425)
+
+> Note: Xcel Energy's November statement had not arrived by 2026-11-08; add it when it is emailed.
+
+## October 2026
 
 | Vendor | Amount |
 |---|---|
@@ -46,10 +59,10 @@ Full transaction history: [`expenses.csv`](./expenses.csv).
 > offset by two separate $100.00 account credits Xfinity applied on 2026-10-13, netting to $76.26.
 > A separate Xcel Energy "Final Bill" of $8.77 (usage ending 2026-10-02) is excluded.
 
-## Running total (August + September + October 2026)
+## Running total (August through November 2026)
 
-- **Combined total:** $5,835.92
-- **Each person's share (50/50):** $2,917.96
+- **Combined total:** $8,592.77
+- **Each person's share (50/50):** $4,296.39 (exact half is $4,296.385)
 
 ## How this updates
 
