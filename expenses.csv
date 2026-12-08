@@ -10,3 +10,6 @@ date,vendor,amount,billing_period,notes
 2026-10-13,Xfinity (credit),-200.00,October 2026,"Two separate $100.00 Xfinity account credits, both 2026-10-13"
 2026-11-02,Domuso (rent),2715.47,November 2026,Rent payment accepted for Viceroy Observatory Park unit 1911-528
 2026-11-26,Xfinity,41.38,November 2026,"Automatic payment scheduled 2026-11-26, bill emailed 2026-11-01"
+2026-12-02,Domuso (rent),2722.99,December 2026,Rent payment accepted for Viceroy Observatory Park unit 1911-528
+2026-12-26,Xfinity,41.38,December 2026,"Automatic payment scheduled 2026-12-26, bill emailed 2026-12-03"
+2026-12-03,Xcel Energy,107.99,December 2026,"Statement dated 2026-11-12 (usage ending 2026-11-11), due 2026-12-03 via auto pay; arrived after the November run so counted in December"
